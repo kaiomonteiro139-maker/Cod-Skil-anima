@@ -54,5 +54,33 @@
     "playlist": "Histórias Completas de Terror",
     "aprovado": false,
     "youtube_id": null
+  },
+  {
+    "id": "short-002",
+    "tipo": "short",
+    "data": "2026-12-04",
+    "hora": "12:00",
+    "arquivo": "../saida/short-002_jogo_do_copo.mp4",
+    "thumbnail": "../thumbs/short-002.jpg",
+    "titulo": "Ele TIROU o dedo do copo… e o copo continuou andando 😨 #shorts",
+    "descricao": "Quatro amigos, um papel com o alfabeto e um copo virado na sala vazia do recreio. Ninguém estava empurrando… e o copo formou uma palavra só. 🥛👻\n\n▶ O que estava ATRÁS deles está na história completa, aqui no canal.\n\nVocê já brincou do jogo do copo? Conta nos comentários o que aconteceu! 👇\n\nInscreva-se para uma lenda nova todo dia ao meio-dia.\n\n—\nHistória baseada em lenda urbana brasileira, contada em animação. Personagens fictícios. Não tente isso em casa.\nAnimação e narração produzidas com auxílio de inteligência artificial.\n\n#JogoDoCopo #LendasUrbanas #Terror #HistóriasDeTerror #LendasBrasileiras",
+    "tags": [
+      "jogo do copo",
+      "brincadeira do copo",
+      "lenda do jogo do copo",
+      "tabuleiro ouija",
+      "lendas urbanas",
+      "lendas urbanas brasileiras",
+      "história de terror",
+      "histórias de terror",
+      "terror animado",
+      "animação de terror",
+      "lenda de escola",
+      "shorts de terror",
+      "creepypasta brasileira"
+    ],
+    "playlist": "Shorts de Terror",
+    "aprovado": false,
+    "youtube_id": null
   }
 ]
