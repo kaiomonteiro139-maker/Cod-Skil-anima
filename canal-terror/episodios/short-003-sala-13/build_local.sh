@@ -1,0 +1,1 @@
+python3 ~/shorts/terror_common/build.py ~/shorts/terror_sala13 && sed -i 's|g.translate(W / 2, H \* (e.y ?? 0.22)); g.scale(s, s);|g.translate(W / 2, H * (e.y ?? 0.22)); g.scale(s * (e.sz ?? 1), s * (e.sz ?? 1));|' ~/shorts/terror_sala13/web/main.js && grep -c "e.sz" ~/shorts/terror_sala13/web/main.js && cd ~/shorts/terror_sala13 && python3 mkstory.py . story
