@@ -63,3 +63,6 @@ bass_drop, record_scratch, explosion, roblox_oof, bruh, cartoon_boing (WAV 48 kH
 - Começar **direto com a narração** (voz no começo do vídeo, sem 0,6 s de silêncio), **sem áudio de meme** (nada de fahh, vine boom, bruh etc.).
   Só música baixa e efeitos tonais discretos. Etiquetas brancas com bolinha vermelha para os fatos, legenda palavra por palavra e "+ Seguir" no final.
 - Projetos-base: `projetos/e-se-gelo`, `projetos/e-se-buraco`, `projetos/e-se-espaco` (mesmo personagem: casaco vermelho, gorro azul).
+
+# Canal de terror (lendas)
+- **Nunca repetir história.** Antes de cada roteiro, ler `canal-terror/HISTORIAS_FEITAS.md` e escolher lenda, cenário, virada e final diferentes dos já feitos; depois de entregar, acrescentar o vídeo nessa lista.
