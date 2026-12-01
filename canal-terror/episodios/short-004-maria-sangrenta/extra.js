@@ -1,0 +1,5 @@
+function DOTX() { const [c, g] = cv(64, 64); const gr = g.createRadialGradient(32, 32, 0, 32, 32, 32); gr.addColorStop(0, "rgba(255,255,255,1)"); gr.addColorStop(1, "rgba(255,255,255,0)"); g.fillStyle = gr; g.fillRect(0, 0, 64, 64); return tex(c, false); }
+const FGLOW = [REAL, MIRR].map((R) => { const s = new THREE.Sprite(new THREE.SpriteMaterial({ map: DOTX(), color: 0xffa040, transparent: true, opacity: 0.5, depthWrite: false, blending: THREE.AdditiveBlending })); s.scale.set(0.35, 0.35, 1); s.position.y = 0.05; R.flame.add(s); return s; });
+let REFL = null;
+// the eyes in the black phone screen
+const PHONE = (() => { const g = grp(scene, 60, 1.5, 0); for (const s of [-1, 1]) { const e = add(SPH, basic(0xffffff), s * 0.11, 0, 0, g); e.scale.set(0.035, 0.022, 0.01); const gl = new THREE.Sprite(new THREE.SpriteMaterial({ map: DOTX(), color: 0xd0e8ff, transparent: true, opacity: 0.6, depthWrite: false, blending: THREE.AdditiveBlending })); gl.scale.set(0.22, 0.16, 1); gl.position.set(s * 0.11, 0, 0.02); g.add(gl); } g.visible = false; return g; })();
